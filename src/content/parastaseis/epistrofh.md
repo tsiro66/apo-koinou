@@ -46,7 +46,6 @@ gallery:
   - ../../assets/parastaseis/epistrofh/DSC05423.jpg
   - ../../assets/parastaseis/epistrofh/DSC05988.jpg
   - ../../assets/parastaseis/epistrofh/DSC06447.jpg
-  - ../../assets/parastaseis/epistrofh/DSC06458.jpg
   - ../../assets/parastaseis/epistrofh/DSC06468.jpg
 carousel: true
 draft: false
