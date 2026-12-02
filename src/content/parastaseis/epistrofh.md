@@ -47,6 +47,29 @@ gallery:
   - ../../assets/parastaseis/epistrofh/DSC05988.jpg
   - ../../assets/parastaseis/epistrofh/DSC06447.jpg
   - ../../assets/parastaseis/epistrofh/DSC06468.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00245.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00335.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00412.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00420.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00524.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00644.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00687.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07403.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07414.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07417.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07420.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07426.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07439.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07441.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07456.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07464.jpg
+  - ../../assets/parastaseis/epistrofh/dsc07469.jpg
+  - ../../assets/parastaseis/epistrofh/dsc09960.jpg
+  - ../../assets/parastaseis/epistrofh/dsc09970.jpg
+  - ../../assets/parastaseis/epistrofh/dsc09981.jpg
+  - ../../assets/parastaseis/epistrofh/dsc09988.jpg
+  - ../../assets/parastaseis/epistrofh/dsc09993.jpg
+  - ../../assets/parastaseis/epistrofh/dsc09997.jpg
 carousel: true
 draft: false
 ---
