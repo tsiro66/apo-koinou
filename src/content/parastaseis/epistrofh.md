@@ -47,7 +47,6 @@ gallery:
   - ../../assets/parastaseis/epistrofh/DSC05988.jpg
   - ../../assets/parastaseis/epistrofh/DSC06447.jpg
   - ../../assets/parastaseis/epistrofh/DSC06468.jpg
-  - ../../assets/parastaseis/epistrofh/dsc00245.jpg
   - ../../assets/parastaseis/epistrofh/dsc00335.jpg
   - ../../assets/parastaseis/epistrofh/dsc00412.jpg
   - ../../assets/parastaseis/epistrofh/dsc00420.jpg
@@ -70,6 +69,7 @@ gallery:
   - ../../assets/parastaseis/epistrofh/dsc09988.jpg
   - ../../assets/parastaseis/epistrofh/dsc09993.jpg
   - ../../assets/parastaseis/epistrofh/dsc09997.jpg
+  - ../../assets/parastaseis/epistrofh/dsc00245.jpg
 carousel: true
 draft: false
 ---
