@@ -50,7 +50,6 @@ performances:
   - venue: Θέατρο Αγορά, Πάτρα
     dates:
       - 2026-12-21
-thumbnail: ../../assets/parastaseis/20261216-153705-1.jpg
 gallery:
   - ../../assets/parastaseis/20261216-153557.jpg
 invitation:
