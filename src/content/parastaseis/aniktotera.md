@@ -32,6 +32,8 @@ summary: >
 crew:
   - role: "Δραματοποιηση - Σκηνοθεσία "
     name: Φώτης Λάζαρης
+  - role: Φωτισμοί
+    name: Βασίλης Λάππας
 thumbnail: ../../assets/parastaseis/20261216-153705-1.jpg
 carousel: false
 draft: false
