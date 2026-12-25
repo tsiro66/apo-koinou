@@ -51,6 +51,26 @@ performances:
     dates:
       - 2026-12-21
 thumbnail: ../../assets/parastaseis/aniktotera/dsc09186-1.jpg
+gallery:
+  - ../../assets/parastaseis/aniktotera/20261216-153705.jpg
+  - ../../assets/parastaseis/aniktotera/20261216-153736.jpg
+  - ../../assets/parastaseis/aniktotera/20261216-153819.jpg
+  - ../../assets/parastaseis/aniktotera/20261216-153904.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09035-801a7db9-aa36-4c5b-9063-4834df8d6f45.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09064-31f932b2-da95-41a5-a81d-5450f8053597.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09085-f466e299-79ad-4b1a-b556-7e86b09639aa.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09095-ef5e7a4e-731c-4cae-a834-d7a0bffe4675.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09102-64b83545-0588-4281-8a73-5490bf154d75.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09120-af0914cf-bea6-45ef-81c3-563589586d62.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09173-f0fd6948-e613-46df-b046-ced6692c8e3a.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09244-658c255e-4a32-448f-851b-dd1c8498409b.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09246-7029a9fb-1949-4de0-ba7a-30110d902bce.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-4.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-8.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-11.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-16.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-28.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-32.jpg
 kritikes:
   - source: ανάρτηση στο facebook
     text: >-
