@@ -34,7 +34,69 @@ crew:
     name: Φώτης Λάζαρης
   - role: Φωτισμοί
     name: Βασίλης Λάππας
+  - role: "Παίζουν "
+    name: >-
+      Γιαννοπούλου Μαρία, Δαλαμήτρου Μαρία, Δελής Παντελής, Λάζαρη Ελένη,
+      Λάζαρης Φώτης, Νταή Ελένη, Σιγαλού Ελένη, Φωτίου Μαρία
+  - role: Μίλησαν για την ποιητική συλλογή
+    name: >-
+      η Μαρία Δαλαμήτρου Ποιήτρια, Dr. Λογοτεχνίας και η Χριστίνα Καραντώνη
+      Ποιήτρια, Φιλόλογος
+performances:
+  - venue: Θεατρο Αγορά  Δευτέρα 21 Δεκεμβρίου 2026
+    dates:
+      - 2026-12-25
 thumbnail: ../../assets/parastaseis/20261216-153705-1.jpg
+gallery:
+  - ../../assets/parastaseis/20261216-153557.jpg
+invitation:
+  - ../../assets/parastaseis/20261216-153736.jpg
+  - ../../assets/parastaseis/20261216-153819.jpg
+  - ../../assets/parastaseis/20261216-153904.jpg
+  - ../../assets/parastaseis/dsc09173-f0fd6948-e613-46df-b046-ced6692c8e3a.jpg
+  - ../../assets/parastaseis/dsc09186-7ee1c2d2-920f-4fd3-a30d-43a9fc792670.jpg
+  - ../../assets/parastaseis/dsc09120-af0914cf-bea6-45ef-81c3-563589586d62.jpg
+  - ../../assets/parastaseis/dsc09102-64b83545-0588-4281-8a73-5490bf154d75.jpg
+  - ../../assets/parastaseis/dsc09095-ef5e7a4e-731c-4cae-a834-d7a0bffe4675.jpg
+  - ../../assets/parastaseis/dsc09085-f466e299-79ad-4b1a-b556-7e86b09639aa.jpg
+  - ../../assets/parastaseis/dsc09069-62bc239c-83d1-401c-b369-c224b12b4924.jpg
+  - ../../assets/parastaseis/dsc09075-03052cf5-d0a0-4c72-8932-2211e0c4db1d-1.jpg
+  - ../../assets/parastaseis/dsc09064-31f932b2-da95-41a5-a81d-5450f8053597.jpg
+  - ../../assets/parastaseis/dsc09035-801a7db9-aa36-4c5b-9063-4834df8d6f45.jpg
+  - ../../assets/parastaseis/tsak-2026122101-1.jpg
+  - ../../assets/parastaseis/tsak-2026122101-5.jpg
+  - ../../assets/parastaseis/tsak-2026122101-8.jpg
+  - ../../assets/parastaseis/tsak-2026122101-9.jpg
+  - ../../assets/parastaseis/tsak-2026122101-11.jpg
+  - ../../assets/parastaseis/tsak-2026122101-12.jpg
+  - ../../assets/parastaseis/tsak-2026122101-15.jpg
+  - ../../assets/parastaseis/tsak-2026122101-16.jpg
+  - ../../assets/parastaseis/tsak-2026122101-22.jpg
+  - ../../assets/parastaseis/dsc09244-658c255e-4a32-448f-851b-dd1c8498409b.jpg
+  - ../../assets/parastaseis/dsc09246-7029a9fb-1949-4de0-ba7a-30110d902bce.jpg
+  - ../../assets/parastaseis/tsak-2026122101-23.jpg
+  - ../../assets/parastaseis/tsak-2026122101-25.jpg
+  - ../../assets/parastaseis/tsak-2026122101-28.jpg
+  - ../../assets/parastaseis/tsak-2026122101-32.jpg
+  - ../../assets/parastaseis/tsak-2026122101-38-1.jpg
+  - ../../assets/parastaseis/tsak-2026122101-39-1.jpg
+kritikes:
+  - source: ανάρτηση στο facebook
+    text: >-
+      Μαίρη Σιδηρά
+
+      "Νύχτα σπαρμένη μάγια", εύθραυστα υλικά, με ζυγισμένο πάθος δοσμένα, που
+      επέτρεπαν στη συγκίνηση να αναδύεται χωρίς να αφαιμάσσει τον λόγο...
+      Μυσταγωγία μουσική και μέλος ριγηλό από την Κωνσταντίνα Νικολακοπούλου,
+      χοροθεατρικά και χορωδιακά μέρη ελεγειακά, όλα συγκοινωνούντα, υπό το
+      σκηνοθετικό όμμα, τη διδαχήτου Φ. Λάζαρη, τη θεωρητική βυθοσκόπηση της
+      Μαρίας Δαλαμήτρου, τη μεταφορά του καλλιτέχνη - "μοναχού" της ποίησης Κ.
+      Ριζάκη από τη Χριστίνα Καραντώνη, το μείζον γεγονόςτης ποιητικής συλλογής
+      της Ελένης Σιγαλού και του Κ. Θ. Ριζάκη, όλα τα στοιχεία αυτής της
+      εκδήλωσης - όπου λόγος και τέχνη συμφιλιωμένα εξαπέλυαν θυμική και έλλογη
+      συγκίνηση -διότι, ναι, συγκινεί κι ο νους, ιδίως όταν αποπνέει τον ηρωισμό
+      των άκρων -εδώ της γλώσσας, όλα συντέλεσαν στο να καταγραφεί εντός μας το
+      σπάνιο στίγμα μιας βαθιάς εμπειρία
 carousel: false
 draft: false
 ---
