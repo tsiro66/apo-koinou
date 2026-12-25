@@ -56,8 +56,8 @@ gallery:
   - ../../assets/parastaseis/aniktotera/20261216-153736.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153819.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153904.jpg
-  - ../../assets/parastaseis/aniktotera/dsc09035-801a7db9-aa36-4c5b-9063-4834df8d6f45.jpg
   - ../../assets/parastaseis/aniktotera/dsc09064-31f932b2-da95-41a5-a81d-5450f8053597.jpg
+  - ../../assets/parastaseis/aniktotera/dsc09035-801a7db9-aa36-4c5b-9063-4834df8d6f45.jpg
   - ../../assets/parastaseis/aniktotera/dsc09085-f466e299-79ad-4b1a-b556-7e86b09639aa.jpg
   - ../../assets/parastaseis/aniktotera/dsc09095-ef5e7a4e-731c-4cae-a834-d7a0bffe4675.jpg
   - ../../assets/parastaseis/aniktotera/dsc09102-64b83545-0588-4281-8a73-5490bf154d75.jpg
