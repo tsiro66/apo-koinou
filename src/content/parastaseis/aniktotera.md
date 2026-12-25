@@ -62,6 +62,7 @@ gallery:
   - ../../assets/parastaseis/aniktotera/dsc09095-ef5e7a4e-731c-4cae-a834-d7a0bffe4675.jpg
   - ../../assets/parastaseis/aniktotera/dsc09102-64b83545-0588-4281-8a73-5490bf154d75.jpg
   - ../../assets/parastaseis/aniktotera/dsc09120-af0914cf-bea6-45ef-81c3-563589586d62.jpg
+  - ../../assets/parastaseis/aniktotera/agora-9-1.jpg
   - ../../assets/parastaseis/aniktotera/dsc09173-f0fd6948-e613-46df-b046-ced6692c8e3a.jpg
   - ../../assets/parastaseis/aniktotera/dsc09244-658c255e-4a32-448f-851b-dd1c8498409b.jpg
   - ../../assets/parastaseis/aniktotera/dsc09246-7029a9fb-1949-4de0-ba7a-30110d902bce.jpg
