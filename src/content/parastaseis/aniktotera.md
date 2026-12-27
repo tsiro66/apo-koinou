@@ -49,7 +49,6 @@ performances:
 thumbnail: ../../assets/parastaseis/aniktotera/dsc09186-2.jpg
 gallery:
   - ../../assets/parastaseis/aniktotera/dsc09186-2.jpg
-  - ../../assets/parastaseis/aniktotera/20261216-153705.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153736.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153819.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153904.jpg
