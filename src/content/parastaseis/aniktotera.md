@@ -68,6 +68,7 @@ gallery:
   - ../../assets/parastaseis/aniktotera/tsak-2026122101-16.jpg
   - ../../assets/parastaseis/aniktotera/tsak-2026122101-28.jpg
   - ../../assets/parastaseis/aniktotera/tsak-2026122101-32.jpg
+  - ../../assets/parastaseis/aniktotera/tsak-2026122101-35.jpg
 kritikes:
   - source: ανάρτηση στο facebook
     text: >-
