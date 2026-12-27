@@ -48,6 +48,7 @@ performances:
       - 2026-12-21
 poster: ../../assets/parastaseis/aniktotera/dsc09186-2.jpg
 gallery:
+  - ../../assets/parastaseis/aniktotera/dsc09186-2.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153705.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153736.jpg
   - ../../assets/parastaseis/aniktotera/20261216-153819.jpg
